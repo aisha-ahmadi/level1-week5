@@ -13,13 +13,13 @@ Complete this task for Assignment 1. Keep this folder inside the same public Wee
 
 ## My evidence
 
-- Fictional activity: TODO
-- Command I ran from the repository root: TODO
-- First observed output: TODO
-- Changed observed output: TODO
-- What saving does: TODO
-- What a local commit records: TODO
-- Why I push after committing: TODO
-- How I checked that GitHub has my final version: TODO
+- Fictional activity: Online Soccer called 'Cyber Soccer'
+- Command I ran from the repository root: 'node day-21/hello.js'
+- First observed output: 'Welcome to Cyber Soccer!'
+- Changed observed output: 'Welcome to the 3rd Annual Cyber Soccer Championship!'
+- What saving does: Saving writes the latest file changes to the disk.
+- What a local commit records: A local commit records a snapshot of the intended files in Git history.
+- Why I push after committing: Pushing sends the committed snapshot to the remote Github repository.
+- How I checked that GitHub has my final version: I opened the Day 21 files on Github and the final Readme and final greeting content were displayed. 
 
 Replace all TODOs with truthful observations. Submit only the repository root URL to the two Moodle assignments when all required work is ready; this folder is not a separate upload.
