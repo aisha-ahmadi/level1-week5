@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4a3820;
+  background: linear-gradient(180deg, #fff8c9 0%, #fffdf2 100%);
+}
+
+header,
+main,
+footer {
+  width: min(100% - 32px, 960px);
+  margin-inline: auto;
+}
+
+header {
+  margin-top: 24px;
+  padding: 20px;
+  border: 3px solid #f2c94c;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffe45c 0%, #ffc53d 100%);
+  text-align: center;
+}
+
+main {
+  padding: 16px 0;
+}
+
+section {
+  min-width: 0;
+  padding: 20px;
+  border: 2px solid #f1cf67;
+  border-radius: 12px;
+  background-color: #fffef7;
+}
+
+button {
+  min-height: 44px;
+  margin: 8px 0;
+  padding: 10px 16px;
+  border: 2px solid #9a6a00;
+  border-radius: 8px;
+  background-color: #ffd95a;
+  color: #4a3820;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid #5a72d8;
+  outline-offset: 3px;
+}
+
+#activity-message {
+  min-height: 52px;
+  margin-bottom: 0;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #fff4ad;
+}
+
+footer {
+  margin-bottom: 24px;
+  padding: 12px 20px;
+  border-top: 3px solid #f2c94c;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  header,
+  main,
+  footer {
+    width: calc(100% - 24px);
+  }
+
+  header {
+    margin-top: 12px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

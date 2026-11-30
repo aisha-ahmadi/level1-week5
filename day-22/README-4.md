@@ -15,13 +15,13 @@ Complete this separate page for Assignment 1. Choose fictional content different
 
 ## My explanation
 
-- Fictional activity and intended visitor: TODO
-- What `index.html` contributes: TODO
-- What `style.css` contributes: TODO
-- Element and CSS rule I inspected in DevTools: TODO
-- One responsive choice, where it is in my code, and why it helps: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and intended visitor: Sunny Lemonade Club is a fictional community activity for children and families who enjoy making drinks and helping neighbors.
+- What `index.html` contributes: It provides the document structure, page title, header, introduction, three descriptive sections, footer, stylesheet link, and JavaScript connection.
+- What `style.css` contributes: It adds readable type, spacing, page-width constraints, flexible cards, a dark header, and a narrow-screen layout.
+- Element and CSS rule I inspected in DevTools: - Element and CSS rule I inspected in DevTools: I inspected a `<section>` card and found the `padding: 20px` rule in the `section` CSS rule in `styles.css`.
+- One responsive choice, where it is in my code, and why it helps: The `main` rule uses `display: flex` and `flex-wrap: wrap`, while each `section` uses `flex: 1 1 240px`. This lets cards wrap on narrow screens instead of overflowing horizontally.
+- Any repair, retest, or unfinished part: - Any repair, retest, or unfinished part: No repair was needed. The 320px layout had no horizontal scrolling, and reloading restored the original saved CSS.
 
 ## How I opened the page
 
-TODO: Explain the local file route or the Codespaces preview command/path you actually used. Keep credentials and private preview links out of the repository.
+I opened `/Users/aishaahmadi/Level1-Week5/day-22/index.html` in Finder and selected it to open in a browser.

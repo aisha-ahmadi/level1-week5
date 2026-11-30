@@ -1,5 +1,95 @@
 /* TODO: Add your page's spacing, readable text, and responsive layout. */
 /* Check the result around 320px and 1280px wide. */
+/* Sunny Lemonade Club page styles */
+* {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
+  min-width: 0;
   font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4a3820;
+  background: linear-gradient(180deg, #fff8c9 0%, #fffdf2 100%);
+}
+
+header,
+main,
+footer {
+  width: min(100% - 32px, 960px);
+  margin-inline: auto;
+}
+
+header {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  padding: 24px;
+  border: 3px solid #f2c94c;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffe45c 0%, #ffc53d 100%);
+  color: #4a3820;
+  box-shadow: 0 8px 20px rgba(204, 150, 35, 0.18);
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(1.9rem, 6vw, 3.25rem);
+  line-height: 1.15;
+}
+
+h2 {
+  margin-bottom: 8px;
+  color: #9a6a00;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+section {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding: 20px;
+  border: 2px solid #f1cf67;
+  border-radius: 12px;
+  background-color: #fffef7;
+  box-shadow: 0 4px 12px rgba(204, 150, 35, 0.12);
+}
+
+footer {
+  margin-bottom: 24px;
+  padding: 16px 24px;
+  border-top: 3px solid #f2c94c;
+  background-color: #fff4ad;
+  border-radius: 12px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  header,
+  main,
+  footer {
+    width: calc(100% - 24px);
+  }
+
+  header {
+    margin-top: 12px;
+    padding: 16px;
+  }
+
+  section {
+    flex-basis: 100%;
+    padding: 16px;
+  }
 }

@@ -1,4 +1,3 @@
-
 # Day 23: A two-message interaction
 
 Complete this separate page for Assignment 1. Use your own fictional activity and two useful messages.
@@ -17,14 +16,14 @@ Complete this separate page for Assignment 1. Use your own fictional activity an
 
 ## My explanation
 
-- Fictional activity and why these two messages help a visitor: TODO
-- My button ID and paragraph ID: TODO
-- My Boolean variable and what each value means: TODO
-- My function name and the parameter it receives: TODO
-- Trace one activation from event to returned message to visible result: TODO
-- What `defer` helps with in this page: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and why these two messages help a visitor: Sunny Lemonade Club is a fictional community activity. The summary tells a visitor where to start, while the details explain duration, preparation, and cleanup.
+- My button ID and paragraph ID: The button ID is `details-button`, and the paragraph ID is `activity-message`.
+- My Boolean variable and what each value means: `showDetails` is `false` for the short initial summary and `true` for the longer meeting details.
+- My function name and the parameter it receives: `getActivityMessage(isDetailed)` receives the Boolean `isDetailed`.
+- Trace one activation from event to returned message to visible result: Clicking the button runs `handleDetailsClick`, which switches `showDetails`, calls `getActivityMessage(showDetails)`, assigns the returned string to `activityMessage.textContent`, and changes the button label.
+- What `defer` helps with in this page: The `defer` attribute waits to run `script.js` until the HTML has been parsed, so the DOM elements can be found safely.
+- Any repair, retest, or unfinished part: No repair was needed. I retested the initial message, both button activations, keyboard behavior, 320px layout, and browser Console; no JavaScript errors appeared.
 
 ## How I opened the page
 
-TODO: Explain the local file route or the Codespaces preview command/path you actually used, without credentials or private preview links.
+I opened `/Users/aishaahmadi/Level1-Week5/day-23/index.html` in Finder, right-clicked it, selected **Open With → Safari**, and tested the page in Safari.

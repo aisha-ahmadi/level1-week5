@@ -1,1 +1,1 @@
-console.log("Hello from the browser");
+console.log("Welcome to Sunny Lemonade Club!");
